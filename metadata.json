@@ -1,0 +1,6 @@
+{
+  "name": "Infinira Live Sandbox",
+  "description": "Interactive enterprise workflow sandbox to normalize messy invoices, detect real-time SLA anomalies, and auto-route enterprise inquiries in milliseconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
